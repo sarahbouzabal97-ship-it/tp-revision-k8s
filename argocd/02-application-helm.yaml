@@ -9,7 +9,7 @@ metadata:
 spec:
   project: formation
   source:
-    repoURL: https://repo-dev.efi-academy.com/services/tp-revision-k8s-g35.git
+    repoURL: https://github.com/sarahbouzabal97-ship-it/tp-revision-k8s.git
     targetRevision: main
     path: helm/tp-revision
     helm:

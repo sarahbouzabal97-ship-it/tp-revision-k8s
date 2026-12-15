@@ -9,7 +9,7 @@ metadata:
 spec:
   project: formation
   source:
-    repoURL: https://repo-dev.efi-academy.com/services/tp-revision-k8s-g35.git
+    repoURL: https://github.com/sarahbouzabal97-ship-it/tp-revision-k8s.git
     targetRevision: main           # branche, tag ou SHA
     path: k8s                      # dossier contenant les manifests
   destination:

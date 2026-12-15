@@ -8,7 +8,7 @@ spec:
   description: Applications de formation EFIlearn
   # Seuls ces dépôts peuvent être sources
   sourceRepos:
-    - https://repo-dev.efi-academy.com/services/tp-revision-k8s-g35.git
+    - https://github.com/sarahbouzabal97-ship-it/tp-revision-k8s.git
   # Seules ces destinations sont autorisées
   destinations:
     - server: https://kubernetes.default.svc
