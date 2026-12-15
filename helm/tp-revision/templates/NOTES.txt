@@ -1,0 +1,8 @@
+ArtiK8s est déployé : release {{ .Release.Name }}, namespace {{ .Release.Namespace }}.
+
+Vérifier :
+  kubectl get all,pvc,ingress,hpa -n {{ .Release.Namespace }}
+{{- if .Values.ingress.enabled }}
+
+Accès : http://{{ .Values.ingress.host }}/
+{{- end }}
